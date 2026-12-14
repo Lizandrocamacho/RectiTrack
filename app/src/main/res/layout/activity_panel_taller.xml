@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/grisFondo">
+
+    <!-- Encabezado Verde del Taller -->
+    <LinearLayout
+        android:id="@+id/headerTaller"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="@color/colorPrimary"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Panel del Taller"
+            android:textColor="@color/blanco"
+            android:textSize="24sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gestión de Motores"
+            android:textColor="@color/blanco"
+            android:textSize="14sp"/>
+    </LinearLayout>
+
+    <!-- Lista desplazable de motores -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/headerTaller"
+        android:layout_above="@id/bottomBarTaller"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:id="@+id/contenedorMotores"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </ScrollView>
+
+    <!-- Barra inferior con botones -->
+    <LinearLayout
+        android:id="@+id/bottomBarTaller"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <!-- Botón para agregar motor -->
+        <Button
+            android:id="@+id/btnAgregarMotor"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="+ Dar de alta nuevo motor"
+            android:backgroundTint="@color/colorPrimary"
+            android:textColor="@color/blanco"
+            android:textStyle="bold"
+            android:padding="16dp"
+            android:layout_marginEnd="16dp"/>
+
+        <!-- Botón de la Papelera del Taller -->
+        <ImageView
+            android:id="@+id/btnPapeleraTaller"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@android:drawable/ic_menu_delete"
+            app:tint="@color/colorPrimary"
+            android:contentDescription="Papelera" />
+    </LinearLayout>
+</RelativeLayout>
